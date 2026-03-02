@@ -13,7 +13,6 @@ This repo is designed to look like a real, shippable module:
 - Jest tests for the LWC logic
 - CI workflow (Node-only: lint + jest)
 
-> You can upload these files to GitHub without connecting any Salesforce org.
 
 ---
 
