@@ -1,0 +1,4 @@
+Name,Quantity__c,UnitPrice__c,Status__c,Notes__c
+Item A,1,10.00,Draft,Seed
+Item B,2,15.50,Approved,Seed
+Item C,0,5.00,Rejected,Seed

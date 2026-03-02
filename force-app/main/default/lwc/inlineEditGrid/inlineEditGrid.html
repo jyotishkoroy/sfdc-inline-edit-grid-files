@@ -1,0 +1,40 @@
+<template>
+    <lightning-card title="Inline Edit Grid" icon-name="utility:table">
+        <div class="slds-p-horizontal_small slds-p-top_small">
+            <div class="slds-grid slds-wrap slds-grid_align-spread slds-m-bottom_x-small">
+                <div class="slds-col slds-size_1-of-1 slds-medium-size_2-of-3">
+                    <lightning-input
+                        type="number"
+                        label="Rows"
+                        value={limitSize}
+                        min="5"
+                        max="200"
+                        onchange={handleLimitChange}
+                        class="limitInput"
+                    ></lightning-input>
+                </div>
+                <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-3 slds-text-align_right slds-p-top_large">
+                    <lightning-button label="Refresh" onclick={refresh}></lightning-button>
+                </div>
+            </div>
+
+            <lightning-datatable
+                key-field="Id"
+                data={rows}
+                columns={columns}
+                draft-values={draftValues}
+                onsave={handleSave}
+                oncellchange={handleCellChange}
+                errors={datatableErrors}
+                hide-checkbox-column
+                show-row-number-column
+                is-loading={isLoading}
+            >
+            </lightning-datatable>
+
+            <div class="slds-m-top_small slds-text-body_small slds-text-color_weak">
+                Tip: Try setting <b>Status</b> to an invalid value to see partial-save behavior.
+            </div>
+        </div>
+    </lightning-card>
+</template>
